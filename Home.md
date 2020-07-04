@@ -1,3 +1,3 @@
 Welcome to my Reading wiki!
 
-A Comprehensive Survey on Graph Neural Networks
+*[summer club](https://github.com/sds131/Reading/wiki/summer-club)
