@@ -1,1 +1,1 @@
-* ## [summer club](https://github.com/sds131/Reading/wiki/summer-club)
+* [summer club](https://github.com/sds131/Reading/wiki/summer-club)
